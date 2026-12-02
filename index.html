@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kyiv Fix — майстер з ремонту квартир у Києві</title>
+<meta name="description" content="Kyiv Fix — ремонт квартир і дрібні роботи в Києві. Приїзд за 2 години, фіксована ціна, гарантія до 12 місяців.">
+<meta name="theme-color" content="#0b1f3a">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="container header__in">
+    <a href="#top" class="logo">Kyiv<span>Fix</span></a>
+    <nav class="nav" id="nav">
+      <a href="#services">Послуги</a>
+      <a href="#calc">Калькулятор</a>
+      <a href="#work">Наші роботи</a>
+      <a href="#steps">Етапи</a>
+      <a href="#faq">Питання</a>
+    </nav>
+    <a href="tel:+380440000000" class="header__phone">+38 (044) 000-00-00</a>
+    <button class="burger" id="burger" aria-label="Меню" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="container hero__in">
+    <div class="hero__text">
+      <span class="badge">Київ і область · щодня 8:00–21:00</span>
+      <h1>Ремонт квартир і дрібні роботи — <em>приїдемо за 2 години</em></h1>
+      <p>Електрика, сантехніка, збірка меблів, оздоблення. Називаємо ціну до початку роботи і не змінюємо її після. Гарантія до 12 місяців.</p>
+      <div class="hero__cta">
+        <a href="#order" class="btn btn--primary">Викликати майстра</a>
+        <a href="#calc" class="btn btn--ghost">Розрахувати вартість</a>
+      </div>
+      <ul class="hero__stats">
+        <li><b>1 200+</b><span>виконаних замовлень</span></li>
+        <li><b>4,9 ★</b><span>середня оцінка</span></li>
+        <li><b>12 міс.</b><span>гарантія на роботи</span></li>
+      </ul>
+    </div>
+    <div class="hero__img">
+      <img src="https://images.unsplash.com/photo-1504148455328-c376907d081c?auto=format&fit=crop&w=900&q=75" alt="Майстер Kyiv Fix виконує ремонтні роботи" width="900" height="700" fetchpriority="high">
+    </div>
+  </div>
+</section>
+
+<section class="section" id="services">
+  <div class="container">
+    <h2>Послуги та ціни</h2>
+    <p class="lead">Ціни вказані «від» — точну суму майстер називає після огляду, до початку робіт.</p>
+    <div class="cards">
+      <article class="card"><div class="ico">⚡</div><h3>Електрика</h3><p>Розетки, вимикачі, світильники, проводка, щиток.</p><div class="price">від 150 ₴</div></article>
+      <article class="card"><div class="ico">🚿</div><h3>Сантехніка</h3><p>Змішувачі, унітази, труби, усунення протікань.</p><div class="price">від 300 ₴</div></article>
+      <article class="card"><div class="ico">🪑</div><h3>Збірка меблів</h3><p>Шафи, ліжка, кухні, полиці з гарантією якості.</p><div class="price">від 400 ₴</div></article>
+      <article class="card"><div class="ico">🎨</div><h3>Фарбування стін</h3><p>Підготовка, шпаклівка, фарбування, шпалери.</p><div class="price">від 120 ₴/м²</div></article>
+      <article class="card"><div class="ico">🧱</div><h3>Укладання плитки</h3><p>Підлога, стіни, фартух на кухні та у ванній.</p><div class="price">від 550 ₴/м²</div></article>
+      <article class="card"><div class="ico">🚪</div><h3>Двері та вікна</h3><p>Встановлення, регулювання, заміна замків.</p><div class="price">від 500 ₴</div></article>
+      <article class="card"><div class="ico">🖼️</div><h3>Навішування</h3><p>Телевізори, полиці, картини, штори й карнизи.</p><div class="price">від 200 ₴</div></article>
+      <article class="card"><div class="ico">🏠</div><h3>Ремонт під ключ</h3><p>Косметичний і капітальний ремонт квартири.</p><div class="price">від 3 500 ₴/м²</div></article>
+    </div>
+  </div>
+</section>
+
+<section class="section section--alt" id="calc">
+  <div class="container">
+    <h2>Калькулятор вартості</h2>
+    <p class="lead">Оберіть роботи й кількість — сума оновлюється одразу.</p>
+    <div class="calc">
+      <div class="calc__list" id="calcList"></div>
+      <aside class="calc__total">
+        <span>Орієнтовна вартість</span>
+        <strong id="calcSum">0 ₴</strong>
+        <small id="calcNote">Оберіть хоча б одну послугу</small>
+        <a href="#order" class="btn btn--primary" id="calcOrder">Замовити за цією ціною</a>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="work">
+  <div class="container">
+    <h2>До і після</h2>
+    <p class="lead">Потягніть повзунок, щоб порівняти кімнату до та після ремонту.</p>
+    <div class="ba" id="ba">
+      <img class="ba__img" src="https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1400&q=75" alt="Кімната після ремонту">
+      <div class="ba__before" id="baBefore">
+        <img class="ba__img ba__img--before" src="https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1400&q=75" alt="Кімната до ремонту">
+      </div>
+      <span class="ba__tag ba__tag--l">До</span>
+      <span class="ba__tag ba__tag--r">Після</span>
+      <div class="ba__line" id="baLine"><i></i></div>
+      <input type="range" min="0" max="100" value="50" id="baRange" aria-label="Порівняння до і після">
+    </div>
+    <div class="gallery">
+      <img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=600&q=70" alt="Оновлена кухня" loading="lazy">
+      <img src="https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=600&q=70" alt="Кухня після ремонту" loading="lazy">
+      <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=600&q=70" alt="Фарбування та оздоблення" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section class="section section--alt" id="steps">
+  <div class="container">
+    <h2>Як ми працюємо</h2>
+    <ol class="steps">
+      <li><b>1</b><h3>Заявка</h3><p>Телефонуєте або залишаєте заявку на сайті — відповімо за 10 хвилин.</p></li>
+      <li><b>2</b><h3>Огляд і ціна</h3><p>Майстер приїздить, оглядає об'єм робіт і називає фіксовану ціну.</p></li>
+      <li><b>3</b><h3>Робота</h3><p>Виконуємо в узгоджений час, захищаємо меблі та підлогу.</p></li>
+      <li><b>4</b><h3>Прибирання</h3><p>Забираємо сміття й залишаємо чисте приміщення.</p></li>
+      <li><b>5</b><h3>Оплата і гарантія</h3><p>Платите після прийняття робіт. Видаємо гарантійний талон.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="section" id="guarantee">
+  <div class="container">
+    <h2>Наші гарантії</h2>
+    <div class="cards cards--3">
+      <article class="card"><div class="ico">🛡️</div><h3>До 12 місяців гарантії</h3><p>Усуваємо недоліки безкоштовно протягом гарантійного терміну.</p></div>
+      <article class="card"><div class="ico">💰</div><h3>Фіксована ціна</h3><p>Сума з кошторису не змінюється, жодних прихованих доплат.</p></div>
+      <article class="card"><div class="ico">⏱️</div><h3>Приїзд за 2 години</h3><p>Якщо запізнимося без попередження — знижка 10% на роботу.</p></div>
+      <article class="card"><div class="ico">✅</div><h3>Оплата після роботи</h3><p>Спочатку ви перевіряєте результат, потім платите.</p></div>
+      <article class="card"><div class="ico">🧹</div><h3>Чисто після себе</h3><p>Прибираємо та вивозимо будівельне сміття.</p></div>
+      <article class="card"><div class="ico">📄</div><h3>Договір і чек</h3><p>Працюємо офіційно: договір, акт робіт, гарантійний талон.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--alt" id="faq">
+  <div class="container container--narrow">
+    <h2>Часті запитання</h2>
+    <details><summary>Скільки коштує виклик майстра?</summary><p>Виклик і огляд безкоштовні, якщо ви замовляєте роботи. Якщо відмовляєтесь після огляду — 200 ₴ за виїзд.</p></details>
+    <details><summary>У яких районах Києва ви працюєте?</summary><p>В усіх районах Києва та найближчих містах області: Бровари, Вишневе, Ірпінь, Буча, Бориспіль.</p></details>
+    <details><summary>Чи привозите ви матеріали?</summary><p>Так. Можемо купити за вашим списком або запропонувати свій варіант. Чеки надаємо, націнки на матеріали немає.</p></details>
+    <details><summary>Як швидко можете приїхати?</summary><p>Зазвичай протягом 2 годин. На конкретний час — домовляємося заздалегідь, у тому числі на вихідні.</p></details>
+    <details><summary>Як відбувається оплата?</summary><p>Готівкою, карткою або переказом — після того, як ви прийняли роботу.</p></details>
+    <details><summary>Що якщо щось зламається після ремонту?</summary><p>Зателефонуйте — приїдемо й виправимо безкоштовно в межах гарантії.</p></details>
+  </div>
+</section>
+
+<section class="section order" id="order">
+  <div class="container order__in">
+    <div class="order__text">
+      <h2>Залиште заявку</h2>
+      <p>Опишіть задачу — передзвонимо за 10 хвилин і погодимо час приїзду.</p>
+      <ul>
+        <li>📞 <a href="tel:+380440000000">+38 (044) 000-00-00</a></li>
+        <li>✈️ <a href="https://t.me/kyivfix" target="_blank" rel="noopener">Telegram @kyivfix</a></li>
+        <li>🕗 Щодня 8:00–21:00</li>
+      </ul>
+    </div>
+    <form class="form" id="orderForm" novalidate>
+      <label>Ім'я
+        <input type="text" name="name" id="fName" placeholder="Олександр" autocomplete="name" required>
+        <small class="err" data-for="fName"></small>
+      </label>
+      <label>Телефон
+        <input type="tel" name="phone" id="fPhone" placeholder="+38 (0__) ___-__-__" autocomplete="tel" inputmode="tel" required>
+        <small class="err" data-for="fPhone"></small>
+      </label>
+      <label>Опис робіт
+        <textarea name="msg" id="fMsg" rows="4" placeholder="Наприклад: замінити змішувач і повісити полицю"></textarea>
+      </label>
+      <button type="submit" class="btn btn--primary btn--block">Надіслати заявку</button>
+      <p class="form__hint">Натискаючи кнопку, ви погоджуєтесь на обробку персональних даних.</p>
+    </form>
+    <div class="success" id="success" hidden>
+      <div class="success__ico">✓</div>
+      <h3>Дякуємо, заявку прийнято!</h3>
+      <p>Ми зателефонуємо вам найближчими 10 хвилинами.</p>
+      <button class="btn btn--ghost" id="again" type="button">Надіслати ще одну</button>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="container footer__in">
+    <a href="#top" class="logo">Kyiv<span>Fix</span></a>
+    <p>Майстер з ремонту квартир і дрібних робіт · Київ</p>
+    <p>© <span id="year">2026</span> Kyiv Fix. Вигадана компанія, сайт створено для демонстрації.</p>
+  </div>
+</footer>
+
+<div class="fab" aria-label="Швидкий зв'язок">
+  <a class="fab__btn fab__tg" href="https://t.me/kyivfix" target="_blank" rel="noopener" aria-label="Написати в Telegram">
+    <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor"><path d="M21.5 3.2 2.6 10.5c-1 .4-1 1.1-.2 1.3l4.8 1.5 1.9 5.8c.2.6.4.8.9.8s.7-.2 1-.5l2.3-2.2 4.700 3.500c.9.5 1.500.2 1.700-.8l3-14.400c.3-1.200-.5-1.800-1.500-1.300zM8.600 13.300l9.500-6c.4-.3.800-.1.500.2l-7.800 7.100-.3 3.300z"/></svg>
+  </a>
+  <a class="fab__btn fab__call" href="tel:+380440000000" aria-label="Зателефонувати">
+    <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 006.6 6.6l2.2-2.2a1 1 0 011-.25c1.100.37 2.300.57 3.600.57a1 1 0 011 1V20a1 1 0 01-1 1C10.600 21 3 13.400 3 4a1 1 0 011-1h3.500a1 1 0 011 1c0 1.300.2 2.500.57 3.600a1 1 0 01-.25 1z"/></svg>
+  </a>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
